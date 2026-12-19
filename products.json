@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updated": "2026-12-19T00:00:00.000Z",
+  "categories": [
+    "Electronics", "Computers & Accessories", "Mobile Accessories", "Home & Kitchen",
+    "Fashion", "Beauty & Personal Care", "Books", "Toys & Games",
+    "Sports & Outdoors", "Automotive", "Office Products", "Gadgets"
+  ],
+  "products": [
+    {
+      "id": "example-headphones",
+      "title": "Example Wireless Noise-Cancelling Headphones",
+      "category": "Electronics",
+      "description": "Over-ear Bluetooth headphones with active noise cancelling.",
+      "recommendation": "A solid all-rounder for commuters who want quieter trips.",
+      "imageUrl": "",
+      "priceText": "",
+      "rating": 4.5,
+      "buyUrl": "https://www.amazon.com/dp/B0EXAMPLE1?tag=yourtag-20",
+      "asin": "B0EXAMPLE1",
+      "highlights": ["Active noise cancelling", "Bluetooth 5", "Foldable design"],
+      "pros": ["Comfortable fit", "Long battery life"],
+      "cons": ["Bulky case"],
+      "tags": ["top", "trending"],
+      "markets": [],
+      "featured": true
+    }
+  ]
+}
