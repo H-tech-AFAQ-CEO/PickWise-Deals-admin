@@ -1,12 +1,42 @@
 {
   "version": 1,
-  "updated": "2026-12-19T00:00:00.000Z",
+  "updated": "2026-12-19T10:10:07.802Z",
   "categories": [
-    "Electronics", "Computers & Accessories", "Mobile Accessories", "Home & Kitchen",
-    "Fashion", "Beauty & Personal Care", "Books", "Toys & Games",
-    "Sports & Outdoors", "Automotive", "Office Products", "Gadgets"
+    "Electronics",
+    "Computers & Accessories",
+    "Mobile Accessories",
+    "Home & Kitchen",
+    "Fashion",
+    "Beauty & Personal Care",
+    "Books",
+    "Toys & Games",
+    "Sports & Outdoors",
+    "Automotive",
+    "Office Products",
+    "Gadgets"
   ],
   "products": [
+    {
+      "id": "demo-afaq",
+      "title": "Demo Afaq",
+      "category": "Electronics",
+      "description": "shghjadsg",
+      "recommendation": "sjhgajsd",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/demo-afaq-mxu98csf.jpg",
+      "priceText": "30",
+      "rating": 0.5,
+      "buyUrl": "https://www.amazon.com/Med-Couture-Womens-Pocket-X-Small/dp/B09SGMBDBG/ref=sr_1_1_sspa?_encoding=UTF8&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&dib=eyJ2IjoiMSJ9.6s7mxUcDHqtkW34Z6Llg1Y6idyqjPVE2KulNrZjfBGWSq5ygSNAPwLUFUUSiEusmiD9i5qGwFw8INe57Sw4l7XwSNfJo-eWcScIECu2WfDovIOtyAa6jXvh5NxHzVAqpI73W2g3nqKhhDZJqE2NqyK5Jkt3piMTnU6imhIxVJieT_7g6ieK-7I5Fzld7FXjcPfgrkw0PD_pE8kPI8i-oFw1gZApzz9gALMEu2DQxxTu6CjSaYcC2Z6AzYHV_USB1OOwadCD62PAjrJydZ4LbaFZSTFmP1gr5CqXjd8E5Nuc.0n6Mn22E9nsB9f5QgsD5R3VqGTAftRgxDS1H90SbB60&dib_tag=se&keywords=women%2Bapparel&pd_rd_r=0c542773-65f4-43c3-82cb-8822ad4458a7&pd_rd_w=gA5RO&pd_rd_wg=6OlBo&qid=1797674975&s=apparel&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&psc=1",
+      "asin": "ASAHSGA",
+      "highlights": [],
+      "pros": [],
+      "cons": [],
+      "tags": [
+        "top",
+        "trending"
+      ],
+      "markets": [],
+      "featured": false
+    },
     {
       "id": "example-headphones",
       "title": "Example Wireless Noise-Cancelling Headphones",
@@ -18,10 +48,22 @@
       "rating": 4.5,
       "buyUrl": "https://www.amazon.com/dp/B0EXAMPLE1?tag=yourtag-20",
       "asin": "B0EXAMPLE1",
-      "highlights": ["Active noise cancelling", "Bluetooth 5", "Foldable design"],
-      "pros": ["Comfortable fit", "Long battery life"],
-      "cons": ["Bulky case"],
-      "tags": ["top", "trending"],
+      "highlights": [
+        "Active noise cancelling",
+        "Bluetooth 5",
+        "Foldable design"
+      ],
+      "pros": [
+        "Comfortable fit",
+        "Long battery life"
+      ],
+      "cons": [
+        "Bulky case"
+      ],
+      "tags": [
+        "top",
+        "trending"
+      ],
       "markets": [],
       "featured": true
     }
