@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T00:00:00.000Z",
+  "updated": "2026-12-20T16:01:24.482Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -15,5 +15,29 @@
     "Office Products",
     "Gadgets"
   ],
-  "products": []
+  "products": [
+    {
+      "id": "spaceaid-bamboo-food-storage-bag-organiz",
+      "title": "SpaceAid Bamboo Food Storage Bag Organizer – 4 Slots",
+      "category": "Home & Kitchen",
+      "description": "Keep your kitchen drawers neat and organized with the SpaceAid Bamboo Food Storage Bag Organizer. This natural bamboo organizer features four separate compartments designed to hold gallon, quart, sandwich, and snack-size food storage bags. It includes 21 label stickers for easy identification and comes fully assembled for convenient use.",
+      "recommendation": "We recommend this organizer for its practical four-slot design, natural bamboo construction, and easy-to-use layout. It helps organize different sizes of food storage bags in one convenient place. The included labels make identifying each compartment easier, while its ready-to-use design eliminates the need for assembly.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/spaceaid-bamboo-food-storage-bag-organiz-mxw13gee.jpg",
+      "priceText": "23.98",
+      "rating": 4.5,
+      "buyUrl": "https://www.amazon.com/SpaceAid-Storage-Organizer-Compatible-Sandwich/dp/B09F9LHD91?crid=2A6OPY4UL0UOT&dib=eyJ2IjoiMSJ9.DJCgVtPUVqjO8vB5BmngAgRXhRcEyLhNaxc2tjYTZzchh6Q7G-t7NxsLFxhOAjz4VJSt3pIZfAV8RixGTItqd7DhhC2wIgkiTMiz8yuYrmNR_Bw0xzoH5Os95WoF3LKIkLaW06IqQjIViFr-meooBItKZ4c53_-3vfv1rIg7QWWx4dH1GXhghp46Jg6tMrRGvcT2ALAA0HmKX8uw3dIZa1q3xrorQLAnce_b8AEO0fr9TH83G-0ffa9BR6CQPFv_ryOb7tk2ckFLj3mlzlr_xYnSMMq-t676g3zVhSyfdzo.wWs4Edmerph-EFJzIB-Lz9lLly_ij94mUmZwULk-aCk&dib_tag=se&keywords=Kitchen%2Borganizers&qid=1797781690&s=kitchen-intl-ship&sprefix=https%2B%2F%2Fwww.amazon.com%2Fgp%2Fhistory%2Bref_%2Bnav_cs_timeline%2Ckitchen-intl-ship%2C682&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&gaOptInStatus=true&ascsubtag=srctok-32cf28318179d6f5&btn_type=ss&btn_ref=srctok-32cf28318179d6f5&linkCode=ll2&tag=pickwisedeals-20&linkId=3f6a848d18bc958ae979b4ca4fcff444&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "asin": "B09F9LHD91",
+      "highlights": [],
+      "pros": [],
+      "cons": [],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [],
+      "featured": true
+    }
+  ]
 }
