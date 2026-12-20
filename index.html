@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>PickWise Admin</title>
 <style>
 :root{--bg:#f6f7f4;--card:#fff;--hi:#eef0eb;--tx:#14201d;--mu:#5b6965;--ln:#e3e6e0;--pr:#0b6b5c;--on:#fff;--soft:#ddf1ec;--er:#b3261e;color-scheme:light}
-[data-theme=dark]{--bg:#0b0f0e;--card:#131918;--hi:#1b2321;--tx:#eaf0ee;--mu:#9dabA6;--ln:#26302e;--pr:#3fd1b5;--on:#04201a;--soft:#16332d;--er:#ff8a80;color-scheme:dark}
+[data-theme=dark]{--bg:#0b0f0e;--card:#131918;--hi:#1b2321;--tx:#eaf0ee;--mu:#9daba6;--ln:#26302e;--pr:#3fd1b5;--on:#04201a;--soft:#16332d;--er:#ff8a80;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif}
 header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--bg);border-bottom:1px solid var(--ln)}
@@ -20,8 +21,8 @@ button:disabled{opacity:.5;cursor:default}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--pr);outline-offset:1px}
 .app{display:grid;grid-template-columns:320px 1fr;gap:16px;max-width:1280px;margin:0 auto;padding:16px}
 .panel{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:14px}
-.list{display:flex;flex-direction:column;gap:8px;max-height:calc(100vh - 170px);overflow:auto;margin-top:10px}
-.item{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--ln);border-radius:12px;cursor:pointer;background:var(--card);text-align:left;width:100%}
+.list{display:flex;flex-direction:column;gap:8px;max-height:calc(100vh - 190px);overflow:auto;margin-top:10px}
+.item{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--ln);border-radius:12px;cursor:pointer;background:var(--card);text-align:left;width:100%;color:var(--tx)}
 .item.sel{border-color:var(--pr);background:var(--soft)}
 .item img,.ph{width:46px;height:46px;border-radius:8px;object-fit:contain;background:#fff;flex:none}
 .ph{display:grid;place-items:center;color:var(--mu);background:var(--hi)}
@@ -30,7 +31,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .badge{font-size:11px;color:var(--pr);font-weight:700}
 .edit{display:grid;grid-template-columns:1fr 220px;gap:20px}
 label{display:block;font-weight:600;font-size:12px;color:var(--mu);margin:12px 0 4px}
-input[type=text],input[type=url],input[type=number],select,textarea{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:9px 11px}
+input[type=text],input[type=url],input[type=number],input[type=password],select,textarea{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:9px 11px}
 textarea{min-height:64px;resize:vertical}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .chk{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px}
@@ -65,12 +66,12 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
   <section class="panel">
     <div style="display:flex;gap:8px"><input type="text" id="q" placeholder="Search products"><button id="bNew" class="pri">New</button></div>
     <div class="list" id="list"></div>
-    <div class="actions"><button id="bDl">Download JSON</button><button id="bReload">Reload</button></div>
+    <div class="actions"><button id="bDl">Download JSON</button><button id="bReload">Reload</button><button id="bLive" title="Checks what the app will download">Test live feed</button></div>
   </section>
 
   <section class="panel" id="editor">
     <div id="empty"><h2 style="margin:0 0 6px;font-size:16px">No product selected</h2>
-      <p class="hint">Pick a product on the left or press New. Changes are saved here first; press Publish to send everything to GitHub.</p></div>
+      <p class="hint">Pick a product on the left or press New. Changes are saved here first; press Publish to send everything to GitHub. The app picks them up on its next refresh.</p></div>
     <form id="f" hidden autocomplete="off">
       <div class="edit"><div>
         <label>Title *</label><input type="text" name="title" required>
@@ -88,13 +89,18 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
         <label>Buy Now link (Amazon affiliate) *</label>
         <input type="url" name="buyUrl" placeholder="https://www.amazon.com/dp/ASIN?tag=yourtag-20 or https://amzn.to/…">
         <div class="hint" id="urlHint"></div>
-        <label>ASIN (optional fallback, 10 characters)</label><input type="text" name="asin" maxlength="10">
+        <label>Links for other marketplaces (optional, one per line: UK=https://…)</label>
+        <textarea name="mk" placeholder="UK=https://www.amazon.co.uk/dp/ASIN?tag=yourtag-21"></textarea>
+        <div class="hint" id="mkHint">Used when the app user has that store selected. Codes: US, UK, CA, DE, FR, IT, ES, JP, AU, AE.</div>
+        <label>ASIN (optional, 10 characters)</label><input type="text" name="asin" maxlength="10">
         <label>Highlights (one per line)</label><textarea name="highlights"></textarea>
         <div class="row"><div><label>Pros (one per line)</label><textarea name="pros"></textarea></div>
           <div><label>Cons (one per line)</label><textarea name="cons"></textarea></div></div>
         <label>Show in sections</label>
         <div class="chk"><label><input type="checkbox" name="tag" value="top">Top picks</label><label><input type="checkbox" name="tag" value="trending">Trending</label><label><input type="checkbox" name="tag" value="value">Best value</label><label><input type="checkbox" name="tag" value="new">Recently added</label><label><input type="checkbox" name="featured">Featured</label></div>
-        <label>Marketplaces (e.g. US, UK; empty = all)</label><input type="text" name="markets">
+        <div class="hint">With no section ticked, products still appear under “All Picks” on the app's home screen.</div>
+        <label>Only show in marketplaces (e.g. US, UK; empty = all)</label><input type="text" name="markets">
+        <div class="hint">Market filtering in the app is active once 2 or more Amazon tracking IDs are set in main.dart.</div>
       </div>
       <aside class="pv"><label style="margin-top:0">Preview</label>
         <div class="c"><div class="im" id="pvIm"></div><div class="tx"><div class="t" id="pvT"></div><div class="hint" id="pvC" style="color:var(--pr)"></div><div class="hint" id="pvP"></div><div class="b">View Product</div></div></div></aside></div>
@@ -108,8 +114,9 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
   <p class="hint">Your token is stored only in this browser. Create a fine-grained token limited to one repo with Contents: Read and write.</p>
   <div class="row"><div><label>Owner</label><input type="text" name="owner" placeholder="your-username"></div><div><label>Repository</label><input type="text" name="repo"></div></div>
   <div class="row"><div><label>Branch</label><input type="text" name="branch" placeholder="main"></div><div><label>JSON file path</label><input type="text" name="path" placeholder="products.json"></div></div>
-  <label>Access token</label><input type="password" name="token" style="width:100%;font:inherit;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:9px 11px">
+  <label>Access token</label><input type="password" name="token">
   <label>Categories (one per line)</label><textarea name="cats" style="min-height:110px"></textarea>
+  <div class="hint">The app shows only categories that contain products. Known icons: the 12 defaults; new names get a generic icon.</div>
   <div class="actions"><button value="save" class="pri">Save and load</button><button value="cancel">Close</button></div>
 </form></dialog>
 <div id="toast" role="status"></div>
@@ -117,14 +124,18 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 <script>
 const $=s=>document.querySelector(s), LS='pickwise-admin';
 const CATS=['Electronics','Computers & Accessories','Mobile Accessories','Home & Kitchen','Fashion','Beauty & Personal Care','Books','Toys & Games','Sports & Outdoors','Automotive','Office Products','Gadgets'];
+const MK=['US','UK','CA','DE','FR','IT','ES','JP','AU','AE'];
 const HOST=/(^|\.)(amazon\.[a-z.]+|amzn\.to|amzn\.eu|amzn\.in|a\.co)$/;
-let cfg=JSON.parse(localStorage.getItem(LS)||'{}'), db={categories:[...CATS],products:[]}, sha=null, cur=-1, img=null, dirty=0;
+const DEF={owner:'h-tech-afaq-ceo',repo:'PickWise-Deals-admin',branch:'main',path:'products.json'};
+let cfg=Object.assign({},DEF,JSON.parse(localStorage.getItem(LS)||'{}'));
+for(const k in DEF)if(!cfg[k])cfg[k]=DEF[k];
+let db={categories:[...CATS],products:[]}, sha=null, cur=-1, img=null, dirty=0, pendingCats=null;
 const f=$('#f');
 
-function toast(m,bad){const t=$('#toast');t.textContent=m;t.style.background=bad?'var(--er)':'';t.style.color=bad?'#fff':'';t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),3800)}
-const ready=()=>cfg.owner&&cfg.repo&&cfg.token?true:(toast('Add your GitHub details in Settings first.',1),false);
+function toast(m,bad){const t=$('#toast');t.textContent=m;t.style.background=bad?'var(--er)':'';t.style.color=bad?'#fff':'';t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),4200)}
+const ready=()=>cfg.owner&&cfg.repo&&cfg.token?true:(toast('Add your GitHub token in Settings first.',1),false);
 const path=()=>cfg.path||'products.json', branch=()=>cfg.branch||'main';
-const api=(p)=>`https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${p}`;
+const api=p=>`https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${p}`;
 async function gh(method,p,body){
   const r=await fetch(api(p)+(method==='GET'?`?ref=${branch()}&t=${Date.now()}`:''),{method,headers:{Authorization:'Bearer '+cfg.token,Accept:'application/vnd.github+json'},body:body&&JSON.stringify(body)});
   if(r.status===404&&method==='GET')return null;
@@ -135,14 +146,18 @@ const u8b64=s=>{const b=new TextEncoder().encode(s);let t='';for(let i=0;i<b.len
 const b64u8=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
 const rawUrl=p=>`https://raw.githubusercontent.com/${cfg.owner}/${cfg.repo}/${branch()}/${p}`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lines=v=>v.split('\n').map(x=>x.trim()).filter(Boolean);
 
 async function load(){
   $('#dot').classList.toggle('on',!!(cfg.owner&&cfg.token));
   if(!(cfg.owner&&cfg.repo&&cfg.token)){render();return}
   try{const j=await gh('GET',path());
-    if(j){const d=JSON.parse(b64u8(j.content));sha=j.sha;db={categories:d.categories?.length?d.categories:[...CATS],products:d.products||[]}}
-    else{sha=null;toast('No file found yet. It will be created on your first Publish.')}
-    dirty=0;cur=-1;render();showForm(false)}
+    if(j){const d=JSON.parse(b64u8(j.content));sha=j.sha;db={categories:d.categories?.length?d.categories:[...CATS],products:Array.isArray(d.products)?d.products:[]}}
+    else{sha=null;db={categories:[...CATS],products:[]};toast('No file found yet. It will be created on your first Publish.')}
+    dirty=0;
+    if(pendingCats){db.categories=pendingCats;pendingCats=null;dirty++}
+    cur=-1;render();showForm(false)}
   catch(e){toast(e.message,1)}}
 
 function render(){
@@ -153,58 +168,74 @@ function render(){
     if(q&&!(p.title+p.category).toLowerCase().includes(q))return;
     const b=document.createElement('button');b.className='item'+(i===cur?' sel':'');
     const src=p._img?.dataUrl||p.imageUrl;
-    b.innerHTML=(src?`<img alt="" src="${esc(src)}">`:'<div class="ph">□</div>')+`<span><b>${esc(p.title)}</b><small>${esc(p.category)}</small></span>`;
+    const t=[...(p.tags||[]),...(p.featured?['featured']:[])].join(' · ');
+    b.innerHTML=(src?`<img alt="" src="${esc(src)}">`:'<div class="ph">□</div>')+`<span><b>${esc(p.title)}</b><small>${esc(p.category)}</small>${t?`<span class="badge" style="display:block">${esc(t)}</span>`:''}</span>`;
     b.onclick=()=>edit(i);$('#list').append(b)});
-  const sel=f.elements.category;sel.innerHTML=db.categories.map(c=>`<option>${esc(c)}</option>`).join('')}
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const sel=f.elements.category,keep=sel.value,cats=[...db.categories];
+  if(keep&&!cats.includes(keep))cats.push(keep);
+  sel.innerHTML=cats.map(c=>`<option>${esc(c)}</option>`).join('');if(keep)sel.value=keep}
 function showForm(on){f.hidden=!on;$('#empty').hidden=on}
 
 function edit(i){
-  cur=i;img=null;const p=i<0?{tags:[],markets:[]}:db.products[i];img=p._img||null;
+  cur=i;render();
+  const p=i<0?{tags:[],markets:[]}:db.products[i];img=p._img||null;
   const s=(n,v)=>f.elements[n].value=v??'';
   ['title','id','description','recommendation','imageUrl','priceText','rating','buyUrl','asin'].forEach(n=>s(n,p[n]));
-  s('category',p.category||db.categories[0]);
+  const cat=p.category||db.categories[0],sel=f.elements.category;
+  if(![...sel.options].some(o=>o.value===cat))sel.add(new Option(cat,cat));
+  sel.value=cat;
   ['highlights','pros','cons'].forEach(n=>s(n,(p[n]||[]).join('\n')));
   s('markets',(p.markets||[]).join(', '));
+  s('mk',Object.entries(p.buyUrlByMarket||{}).map(([k,v])=>k+'='+v).join('\n'));
   f.querySelectorAll('[name=tag]').forEach(c=>c.checked=(p.tags||[]).includes(c.value));
   f.elements.featured.checked=!!p.featured;
   f.elements.id.readOnly=i>=0;$('#file').value='';$('#msg').textContent='';
-  $('#bDel').hidden=i<0;showForm(true);render();preview();
+  $('#bDel').hidden=i<0;showForm(true);preview();
   if(innerWidth<860)$('#editor').scrollIntoView({behavior:'smooth'})}
 
-const lines=v=>v.split('\n').map(x=>x.trim()).filter(Boolean);
+function parseMk(v){const o={},bad=[];lines(v).forEach(l=>{const i=l.indexOf('='),k=l.slice(0,i).trim().toUpperCase(),u=l.slice(i+1).trim();if(i<1||!MK.includes(k)||!urlOk(u))bad.push(l);else o[k]=u});return{o,bad}}
 function read(){const g=n=>f.elements[n].value.trim();
-  return{id:g('id'),title:g('title'),category:g('category'),description:g('description'),recommendation:g('recommendation'),imageUrl:g('imageUrl'),priceText:g('priceText'),rating:g('rating')?+g('rating'):undefined,buyUrl:g('buyUrl'),asin:g('asin').toUpperCase(),highlights:lines(g('highlights')),pros:lines(g('pros')),cons:lines(g('cons')),tags:[...f.querySelectorAll('[name=tag]:checked')].map(x=>x.value),markets:g('markets').toUpperCase().split(/[\s,]+/).filter(Boolean),featured:f.elements.featured.checked}}
+  return{id:g('id'),title:g('title'),category:g('category'),description:g('description'),recommendation:g('recommendation'),imageUrl:g('imageUrl'),priceText:g('priceText'),rating:g('rating')?+g('rating'):undefined,buyUrl:g('buyUrl'),buyUrlByMarket:parseMk(g('mk')).o,asin:g('asin').toUpperCase(),highlights:lines(g('highlights')),pros:lines(g('pros')),cons:lines(g('cons')),tags:[...f.querySelectorAll('[name=tag]:checked')].map(x=>x.value),markets:g('markets').toUpperCase().split(/[\s,]+/).filter(Boolean),featured:f.elements.featured.checked}}
 function urlOk(v){try{const u=new URL(v);return u.protocol==='https:'&&HOST.test(u.hostname.toLowerCase())}catch{return false}}
 function preview(){const p=read();
   $('#pvT').textContent=p.title||'Product title';$('#pvC').textContent=p.category;
   $('#pvP').textContent=[p.priceText,p.rating?'★ '+p.rating:''].filter(Boolean).join('   ');
   const src=img?.dataUrl||p.imageUrl;$('#pvIm').innerHTML=src?`<img alt="" src="${esc(src)}">`:'<span class="hint">No image</span>';
   const h=$('#urlHint');
-  if(!p.buyUrl){h.textContent='Required unless you add an ASIN below.';h.className='hint'}
+  if(!p.buyUrl){h.textContent='Required.';h.className='hint'}
   else if(urlOk(p.buyUrl)){h.textContent='Link looks good.';h.className='hint'}
-  else{h.textContent='Must be an https link to Amazon (amazon.*, amzn.to, a.co).';h.className='hint err'}}
+  else{h.textContent='Must be an https link to Amazon (amazon.*, amzn.to, a.co).';h.className='hint err'}
+  const bad=parseMk(f.elements.mk.value).bad,m=$('#mkHint');
+  m.className='hint'+(bad.length?' err':'');m.textContent=bad.length?'Check this line: '+bad[0]:'Used when the app user has that store selected. Codes: '+MK.join(', ')+'.'}
 f.addEventListener('input',preview);
 
 $('#file').onchange=async e=>{
   const file=e.target.files[0];if(!file)return;if(!(cfg.owner&&cfg.repo))return toast('Add your GitHub details in Settings first.',1);
-  const bmp=await createImageBitmap(file),k=Math.min(1,900/Math.max(bmp.width,bmp.height));
+  try{const bmp=await createImageBitmap(file),k=Math.min(1,900/Math.max(bmp.width,bmp.height));
   const c=document.createElement('canvas');c.width=Math.round(bmp.width*k);c.height=Math.round(bmp.height*k);
   const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(bmp,0,0,c.width,c.height);
   const dataUrl=c.toDataURL('image/jpeg',.86);
   const name=`images/${slug(f.elements.title.value)||'product'}-${Date.now().toString(36)}.jpg`;
-  img={path:name,b64:dataUrl.split(',')[1],dataUrl};f.elements.imageUrl.value=rawUrl(name);preview()};
+  img={path:name,b64:dataUrl.split(',')[1],dataUrl};f.elements.imageUrl.value=rawUrl(name);preview()}
+  catch{toast('That image could not be read.',1)}};
 
 f.onsubmit=e=>{e.preventDefault();
   const p=read(),m=$('#msg');
   if(!p.title)return m.textContent='Title is required.';
-  if(p.buyUrl&&!urlOk(p.buyUrl))return m.textContent='Fix the Buy Now link first.';
-  if(!p.buyUrl&&!/^[A-Z0-9]{10}$/.test(p.asin))return m.textContent='Add a Buy Now link or a valid 10-character ASIN.';
-  if(cur<0){p.id=p.id||slug(p.title)||'p'+Date.now().toString(36);if(db.products.some(x=>x.id===p.id))return m.textContent='That product ID already exists.'}
-  const clean={};for(const[k,v]of Object.entries(p)){if(v===''||v===undefined||(Array.isArray(v)&&!v.length&&!['highlights','pros','cons','tags','markets'].includes(k)))continue;clean[k]=v}
+  if(!p.category)return m.textContent='Choose a category.';
+  if(!p.buyUrl)return m.textContent='Add the Buy Now link.';
+  if(!urlOk(p.buyUrl))return m.textContent='Fix the Buy Now link first.';
+  if(parseMk(f.elements.mk.value).bad.length)return m.textContent='Fix the marketplace links first.';
+  if(p.asin&&!/^[A-Z0-9]{10}$/.test(p.asin))return m.textContent='ASIN must be 10 letters/numbers, or leave it empty.';
+  if(p.rating!==undefined&&!(p.rating>=0&&p.rating<=5))return m.textContent='Rating must be between 0 and 5.';
+  const badM=p.markets.filter(x=>!MK.includes(x));if(badM.length)return m.textContent='Unknown marketplace: '+badM[0];
+  if(p.imageUrl&&!/^https:\/\//.test(p.imageUrl))return m.textContent='Image URL must start with https://';
+  if(cur<0){p.id=slug(p.id||p.title)||'p'+Date.now().toString(36);if(db.products.some(x=>x.id===p.id))return m.textContent='That product ID already exists.'}
+  m.textContent='';
+  const clean={};for(const[k,v]of Object.entries(p)){if(v===''||v===undefined||(Array.isArray(v)&&!v.length&&!['highlights','pros','cons','tags','markets'].includes(k))||(k==='buyUrlByMarket'&&!Object.keys(v).length))continue;clean[k]=v}
   const old=cur>=0?db.products[cur]:{};const merged=Object.assign({},old,clean);
-  for(const k of['priceText','imageUrl','buyUrl','asin','rating'])if(!(k in clean))delete merged[k];
-  if(img)merged._img=img;
+  for(const k of['priceText','imageUrl','buyUrl','asin','rating','buyUrlByMarket'])if(!(k in clean))delete merged[k];
+  if(img)merged._img=img;else delete merged._img;
   if(cur<0){db.products.unshift(merged);cur=0}else db.products[cur]=merged;
   dirty++;render();toast('Saved. Press Publish to send it to GitHub.')};
 
@@ -212,23 +243,33 @@ $('#bDel').onclick=()=>{if(cur<0||!confirm('Delete this product?'))return;db.pro
 $('#bNew').onclick=()=>edit(-1);
 $('#q').oninput=render;
 $('#bReload').onclick=()=>{if(!dirty||confirm('Discard unpublished changes?'))load()};
-$('#bDl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out(),null,2)],{type:'application/json'}));a.download='products.json';a.click()};
 const out=()=>({version:1,updated:new Date().toISOString(),categories:db.categories,products:db.products.map(({_img,...p})=>p)});
+$('#bDl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out(),null,2)],{type:'application/json'}));a.download='products.json';a.click()};
+$('#bLive').onclick=async()=>{
+  if(!(cfg.owner&&cfg.repo))return toast('Add your GitHub details in Settings first.',1);
+  const u=`https://${cfg.owner.toLowerCase()}.github.io/${cfg.repo}/${path()}?t=${Date.now()}`;
+  try{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();
+    toast(`Live feed OK: ${(j.products||[]).length} products, ${(j.categories||[]).length} categories.`)}
+  catch{toast('Live feed not reachable. After Publish, GitHub Pages can take 1–2 minutes.',1)}};
 
 $('#bPub').onclick=async()=>{
   if(!ready())return;const b=$('#bPub');b.disabled=true;b.textContent='Publishing…';
   try{
-    for(const p of db.products)if(p._img){await gh('PUT',p._img.path,{message:'Add image for '+p.id,content:p._img.b64,branch:branch()});delete p._img}
+    for(const p of db.products)if(p._img){
+      if(p.imageUrl===rawUrl(p._img.path))await gh('PUT',p._img.path,{message:'Add image for '+p.id,content:p._img.b64,branch:branch()});
+      delete p._img}
     const r=await gh('PUT',path(),{message:'Update products',content:u8b64(JSON.stringify(out(),null,2)),branch:branch(),...(sha?{sha}:{})});
-    sha=r.content.sha;dirty=0;render();toast('Published. The app picks it up on its next refresh.')}
+    sha=r.content.sha;dirty=0;render();toast('Published. The app updates on its next refresh (about 1–2 minutes).')}
   catch(e){toast(e.message,1)}finally{b.disabled=false;b.textContent='Publish'}};
 
 const dlg=$('#dlg'),sf=$('#sf');
 $('#bSet').onclick=()=>{for(const n of['owner','repo','branch','path','token'])sf.elements[n].value=cfg[n]||'';sf.elements.cats.value=db.categories.join('\n');dlg.showModal()};
 sf.onsubmit=e=>{if(e.submitter?.value!=='save')return;
   for(const n of['owner','repo','branch','path','token'])cfg[n]=sf.elements[n].value.trim();
-  const c=lines(sf.elements.cats.value);if(c.length&&c.join()!==db.categories.join()){db.categories=c;dirty++}
-  localStorage.setItem(LS,JSON.stringify(cfg));setTimeout(load,0)};
+  const c=[...new Set(lines(sf.elements.cats.value))];if(c.length&&c.join()!==db.categories.join())pendingCats=c;
+  localStorage.setItem(LS,JSON.stringify(cfg));
+  if(!(cfg.owner&&cfg.repo&&cfg.token)&&pendingCats){db.categories=pendingCats;pendingCats=null;dirty++;render()}
+  setTimeout(load,0)};
 
 const th=localStorage.getItem(LS+'-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
 document.documentElement.dataset.theme=th;
