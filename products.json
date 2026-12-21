@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T14:14:22.770Z",
+  "updated": "2026-12-21T14:19:30.673Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,54 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "molosleeve-airtag-protective-case-shockp",
+      "title": "MOLOSLEEVE AirTag Protective Case – Shockproof Hard PC Keychain Holder for AirTag 2nd Gen (2026) & 1st Gen (2021), Scratch-Resistant Tracker Cover, Black",
+      "category": "Electronics",
+      "description": "Protect your Apple AirTag with the MOLOSLEEVE Protective Case, designed for AirTag 2nd Generation (2026) and 1st Generation (2021). Made from durable hard PC material, this protective holder helps guard your tracker against everyday drops, bumps, and scratches.\n\nThe secure keychain ring makes it easy to attach your AirTag to keys, backpacks, luggage, pet leashes, and other personal belongings. Its precise-fit design helps keep the tracker securely in place while allowing its signal and sound to work without interference.\n\nAvailable in multiple colors and pack options, making it a practical accessory for everyday tracking and travel.\nNote: Apple AirTag tracker is not included.",
+      "recommendation": "A practical and affordable accessory for Apple AirTag owners. It offers everyday protection against scratches and bumps, a convenient keychain attachment, and compatibility with both AirTag generations. With a 4.6-star rating, more than 19,000 ratings, and 10K+ purchases in the past month according to the listing, it is a popular option for protecting tracking devices.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/molosleeve-airtag-protective-case-shockp-mxxd0q4w.jpg",
+      "priceText": "5.99",
+      "rating": 4.6,
+      "buyUrl": "https://www.amazon.com/MOLOSLEEVE-Keychain-Anti-Scratch-Airtags-Accessories/dp/B0CGDDXY11?crid=1IF7C8A2IQ9HP&dib=eyJ2IjoiMSJ9.DrIAft7vqX73wIvgXycIhPgtw9nbuMhCJQD8OGCpsz-Zbe7xWKSFQ2garE9cfgDNZCrHKTMzgGB1pmg3PE_ZiOW8cVLwYQ9T1NJn6Sz6wtNeJEPzwBsava8Ax9kNjlaom9ANqOwWkPtFwiDaWiSHclblsujGSKumcAyew2Ms79yPWeDGXRJ0RxSGjLlB8oxGmKc4DhtKAGHwg7md-kJ45B9qDqGFzgShbHqLkhHDVWk.cCKRejKDW47oN0zhrqraxCLGqVX-ZApcjykaXE4XSuE&dib_tag=se&keywords=apple%2Bairtag&qid=1797862582&sprefix=Apple%2Bair%2Caps%2C594&sr=8-2&th=1&linkCode=ll2&tag=pickwisedeals-20&linkId=8aaa8da791ed83fc8cee58ae4f670d20&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "Compatible with AirTag 2nd Generation (2026) and 1st Generation (2021)",
+        "Durable hard PC protective material",
+        "Helps protect against daily drops, bumps, and scratches",
+        "Secure keychain ring attachment",
+        "Designed to avoid blocking tracker signal and sound",
+        "Suitable for keys, luggage, backpacks, and pet leashes",
+        "Available in multiple colors and pack options",
+        "Apple AirTag tracker is not included"
+      ],
+      "pros": [
+        "Affordable price for the selected black option",
+        "4.6-star customer rating",
+        "More than 19,000 customer ratings",
+        "10K+ bought in the past month according to Amazon",
+        "Lightweight and convenient keychain design",
+        "Hard PC material for everyday protection",
+        "Multiple color and pack options",
+        "Compatible with two AirTag generations"
+      ],
+      "cons": [
+        "Apple AirTag tracker is not included",
+        "Does not provide GPS tracking by itself",
+        "Only compatible with Apple AirTag devices",
+        "Different pack sizes and colors have different prices",
+        "Does not provide complete protection against severe impacts or water damage"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "gourmia-7-qt-digital-air-fryer-12-cookin",
       "title": "Gourmia 7 Qt Digital Air Fryer – 12 Cooking Presets, Touchscreen Controls, Adjustable Temperature, Dishwasher-Safe Basket & Crisper Tray (Black)",
