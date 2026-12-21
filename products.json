@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T14:10:00.161Z",
+  "updated": "2026-12-21T14:14:22.770Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,55 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "gourmia-7-qt-digital-air-fryer-12-cookin",
+      "title": "Gourmia 7 Qt Digital Air Fryer – 12 Cooking Presets, Touchscreen Controls, Adjustable Temperature, Dishwasher-Safe Basket & Crisper Tray (Black)",
+      "category": "Home & Kitchen",
+      "description": "Make everyday cooking easier with the Gourmia 7 Qt Digital Air Fryer. Designed for families and everyday meal preparation, this spacious air fryer lets you prepare crispy favorites, vegetables, seafood and more with little to no oil.\n\nFeaturing a generous 7-quart cooking basket, this appliance offers plenty of room for family-sized portions. Its digital LED display and intuitive touch controls make cooking simple, while 12 one-touch presets help you prepare popular meals with convenience.\n\nThe FryForce 360° technology circulates hot air to deliver crispy cooking results. Adjustable temperature settings from 90°F to 400°F provide flexibility for different recipes.\n\nCleanup is simple thanks to the nonstick basket and crisper tray, which are top-rack dishwasher safe.\n\nA convenient kitchen appliance for families, busy professionals and anyone looking for easier everyday cooking.",
+      "recommendation": "The Gourmia 7 Qt Air Fryer is a practical choice for people who want convenient family-sized cooking. Its large capacity, 12 cooking presets, digital touch controls and easy-clean design make it a useful addition to modern kitchens. With a 4.5-star customer rating and more than 6,000 purchases in the past month, it is an attractive product to consider for your kitchen deals collection.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/product-mxxctbop.jpg",
+      "priceText": "59.99",
+      "rating": 4.5,
+      "buyUrl": "https://www.amazon.com/Gourmia-Air-Fryer-Technology-Dishwasher-Safe/dp/B08R6GZ2KP?crid=1WTM02AC78XTY&dib=eyJ2IjoiMSJ9.7GTowuJ5gUVPevT7VamQ_mNjuDV0_cZ47VoEWY_T1OnqQdcrPuAMEim3r8r9wuKi_pzWMscKdjJPyTZ5vhlpzTjzndsQQ-96NXZ9C0R0QHerGHodX9y4Z-Ft1IkdCcoavuqEMCJ__IXCODPPhLCq1gA8BUbuYUFkSXbA8_CjA3tRva4bEpuvnq5jeCEyt9v25eoUQOof4UIDbNQMlG0MfuEPdNCcjgp5vP0ABed6s38.MNT9LxqfKrVN2ouLLeoBPw0AbicL50oaLEyqlBVGZV0&dib_tag=se&keywords=air%2Bfryer&qid=1797862262&sprefix=Air%2Bfy%2Caps%2C766&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=pickwisedeals-20&linkId=d1a2c1bfabb473409e458d51178b5bd0&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "Spacious 7-quart family-size cooking capacity",
+        "12 convenient one-touch cooking presets",
+        "Digital LED display with touchscreen controls",
+        "Adjustable temperature from 90°F to 400°F",
+        "FryForce 360° air circulation technology",
+        "Cook crispy meals with little to no oil",
+        "Preheat and turn reminder indicators",
+        "Nonstick cooking basket",
+        "Dishwasher-safe basket and crisper tray",
+        "Ideal for fries, wings, vegetables, seafood and more"
+      ],
+      "pros": [
+        "Large 7-quart capacity",
+        "12 cooking presets",
+        "Easy digital touch controls",
+        "Wide temperature range",
+        "Convenient dishwasher-safe parts",
+        "Suitable for family meals",
+        "Strong customer rating"
+      ],
+      "cons": [
+        "Takes up countertop space",
+        "Requires electricity",
+        "May be bulky for small kitchens",
+        "Cooking capacity depends on food size and arrangement",
+        "US version is 120V; international buyers must verify voltage compatibility"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "olarhike-10-piece-compression-packing-cu",
       "title": "OlarHike 10-Piece Compression Packing Cubes for Travel – Expandable Space-Saving Suitcase Organizer Bags with Toiletry Bag, Shoe Bag & Laundry Bag (Black)",
