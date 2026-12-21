@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T14:03:31.516Z",
+  "updated": "2026-12-21T14:10:00.161Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,56 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "olarhike-10-piece-compression-packing-cu",
+      "title": "OlarHike 10-Piece Compression Packing Cubes for Travel – Expandable Space-Saving Suitcase Organizer Bags with Toiletry Bag, Shoe Bag & Laundry Bag (Black)",
+      "category": "Home & Kitchen",
+      "description": "Make packing easier and keep your luggage organized with the OlarHike 10-Piece Compression Packing Cubes Set. Designed for travelers who want more space and better organization, this versatile set helps separate clothes, shoes, toiletries, and laundry inside your suitcase.\n\nThe compression zipper system reduces the bulk of packed clothing, helping you maximize available luggage space. Breathable mesh panels make it easier to identify your belongings, while durable polyester construction and reinforced stitching are designed for repeated travel use.\n\nThe 10-piece set includes multiple compression cubes in different sizes, a hanging toiletry bag, shoe bag, laundry bag, versatile pouch, and additional travel organizers. Ideal for vacations, business trips, weekend getaways, and extended travel.\n\nKeep your suitcase neat, save packing space, and travel with greater convenience.",
+      "recommendation": "We recommend the OlarHike Compression Packing Cubes for travelers who want to organize their luggage and make better use of suitcase space. Its 10-piece collection provides dedicated storage for clothing, shoes, toiletries, and laundry. The compression zipper design helps reduce packed clothing volume, while mesh panels make finding items easier. With a 4.6-star rating and more than 14,000 customer reviews, this is an appealing travel accessory worth considering.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/olarhike-10-piece-compression-packing-cu-mxxcogkw.jpg",
+      "priceText": "29.98",
+      "rating": 4.6,
+      "buyUrl": "https://www.amazon.com/Compression-Essentials-Compressible-Expandable-OlarHike/dp/B0D99J3X5L?crid=5LC74IVHCK99&dib=eyJ2IjoiMSJ9.D4SpQbbTMkRqgKTNY0BzKEqER7hG44Lrm52efLtpIPv8Z50BNuqIGfWD-bvNoY3yihWMHccB1bWX_2-s85uDCxvo7YvnwRyb3Z8dd2_4cI1EujD6BXILz7Hq9TFUhLm9YE3_IJ2RCts6ALOiFOQOe0GBo57L1n_c9R9_TBq9ismI1pp_-hfnN0WIVkWzN2SlVadAH3ew-Q4tIM2c3tckItCRKsi7gPlLoHe5pa4Bps8l6eNnLIcOQv9YFPDf8EDuYMVBdzJQcVCt1zLV8s_VD0trn6azGKQj5Y9v0K-ZyGs.EIjDBZ5h6DMZQBBJ4MNfCJVwDKrbQuGmo-ThLTIzqnw&dib_tag=se&keywords=Travel%2BPacking%2BCubes&qid=1797861935&s=hi&sprefix=travel%2Bpacking%2Bcubes%2Ctools-intl-ship%2C588&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=pickwisedeals-20&linkId=33b0669893d2e4b9420c6292d5ec1a20&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "Complete 10-piece travel organization set",
+        "Compression zipper system helps save luggage space",
+        "Multiple cube sizes for different clothing items",
+        "Includes hanging toiletry bag",
+        "Includes separate shoe storage bag",
+        "Includes machine-washable laundry bag",
+        "Breathable mesh panels for easy visibility",
+        "Durable high-density polyester construction",
+        "Reinforced stitching and heavy-duty zippers",
+        "Suitable for suitcases measuring 20–32 inches",
+        "Great for vacations, business trips and weekend travel"
+      ],
+      "pros": [
+        "Complete 10-piece organization set",
+        "Compression feature helps maximize suitcase space",
+        "Multiple sizes for different travel essentials",
+        "Separate storage for shoes and toiletries",
+        "Lightweight and portable",
+        "Mesh panels help identify packed items",
+        "Highly rated by Amazon customers"
+      ],
+      "cons": [
+        "Requires manual compression using zippers",
+        "Compression capacity depends on clothing type",
+        "Takes up some suitcase space itself",
+        "Not a vacuum-sealing system",
+        "Black color may make some items harder to identify"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "fapula-usb-c-wired-earbuds-2-pack-headph",
       "title": "FAPULA USB-C Wired Earbuds (2 Pack) – Headphones with Microphone, Volume Control & Stereo Sound for iPhone, Samsung Galaxy and USB-C Devices",
