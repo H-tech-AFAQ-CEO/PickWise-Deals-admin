@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T13:57:24.724Z",
+  "updated": "2026-12-21T14:03:31.516Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,54 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "fapula-usb-c-wired-earbuds-2-pack-headph",
+      "title": "FAPULA USB-C Wired Earbuds (2 Pack) – Headphones with Microphone, Volume Control & Stereo Sound for iPhone, Samsung Galaxy and USB-C Devices",
+      "category": "Electronics",
+      "description": "Upgrade your everyday listening experience with the FAPULA USB-C Wired Earbuds 2-Pack. Designed for compatible USB-C smartphones, tablets and other devices, these headphones deliver clear stereo sound with powerful 14.2mm drivers.\n\nFeaturing a built-in microphone and convenient 3-button inline remote, you can manage calls, adjust volume, and control your music with ease. The comfortable semi-in-ear design and lightweight 1.2-meter cable make them suitable for commuting, studying, working, and travelling.\n\nEach package includes two pairs of wired USB-C earphones, giving you an extra pair for home, work, or travel.",
+      "recommendation": "A practical and affordable audio accessory for everyday use. These FAPULA USB-C earbuds offer two pairs in one package, built-in microphone functionality, convenient music controls, and broad compatibility with popular USB-C devices. With a 4.6-star Amazon rating and over 1,000 purchases in the past month, they are worth considering for customers looking for convenient wired headphones.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/fapula-usb-c-wired-earbuds-2-pack-headph-mxxcfhrz.jpg",
+      "priceText": "19.99",
+      "rating": 4.6,
+      "buyUrl": "https://www.amazon.com/Earbuds-Headphones-Control-Isolation-Earphones/dp/B0HP9QLL35?crid=2EXNEGJQNS2LQ&dib=eyJ2IjoiMSJ9.YLyCUo9EXU9YwZseg7agkqCOy9zijkym_E1WqEf92rhsp6Tp2WSZW6oa_9cV88Vegi1EMoi8SvWK7wa7p0XI7zp9E3DLOmX35NhKqMtRznHYRqZUQN0ZK3qmiipXrO3D_xMYoU5liEAFmRNtVJOoKQkIcp4zUmmmrTLj-YEd7ydrnYLdNdnUI6gSY_5575toexpOpjEcYcMND8RWqbprAw5_-At0hdPqs-5TK_sq2ZQ.UWhN9OPoi2PS-meeGmAPPK2dVU_bRffrttUxak2EjH4&dib_tag=se&keywords=earbuds&qid=1797861552&s=computers-intl-ship&sprefix=earbu%2Ccomputers-intl-ship%2C414&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&linkCode=ll2&tag=pickwisedeals-20&linkId=20716ef4d047b1a51af5046bef45fa88&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "Convenient 2-pack of USB-C wired earbuds",
+        "Compatible with supported iPhone USB-C models",
+        "Compatible with supported Samsung Galaxy devices",
+        "Works with compatible USB-C tablets and phones",
+        "Built-in microphone for calls",
+        "Convenient 3-button inline remote",
+        "14.2mm audio drivers",
+        "Clear stereo audio experience",
+        "Comfortable semi-in-ear design",
+        "Lightweight 1.2-meter cable"
+      ],
+      "pros": [
+        "Two pairs included in one package",
+        "Affordable price per pair",
+        "Built-in microphone",
+        "Inline volume and music controls",
+        "Broad USB-C device compatibility",
+        "Lightweight and portable"
+      ],
+      "cons": [
+        "Wired design limits movement",
+        "Requires USB-C digital audio support",
+        "Not compatible with every USB-C device",
+        "No wireless connectivity",
+        "Semi-in-ear fit may not suit everyone"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "stanley-quencher-h2-0-flow-state-tumbler",
       "title": "STANLEY Quencher H2.0 Flow State Tumbler – 30 oz, Peony Pink",
