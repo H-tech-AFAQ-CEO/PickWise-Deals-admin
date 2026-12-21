@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T14:19:30.673Z",
+  "updated": "2026-12-21T14:22:34.591Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,61 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "orzly-hornet-rx-250-4-in-1-rgb-gaming-bu",
+      "title": "Orzly Hornet RX-250 4-in-1 RGB Gaming Bundle – Wired Gaming Keyboard, Mouse, Headset & Mouse Pad for PC, PS5, PS4, Xbox, Steam Deck and Mac – Black",
+      "category": "Computers & Accessories",
+      "description": "Upgrade your gaming setup with the Orzly Hornet RX-250 4-in-1 Gaming Bundle. This complete gaming accessory set includes an RGB backlit keyboard, adjustable DPI gaming mouse, stereo gaming headset with microphone, and a matching mouse pad.\n\nThe full-size 104-key wired membrane keyboard features customizable RGB lighting, 19-key rollover, anti-ghosting technology, and foldable anti-slip feet. It is rated for up to 8 million keystrokes and includes spill-resistant drainage.\n\nThe lightweight 90g ambidextrous gaming mouse offers four adjustable DPI settings: 1200, 1600, 2400, and 3200. Its RGB lighting adds style to your gaming desk.\n\nThe RX250 stereo headset features cushioned ear cups, a lightweight aluminium frame, a suspended headband, and a foldable microphone with 120-degree rotation. Convenient in-line controls allow quick volume adjustment.\n\nThe included mouse pad has a high-density cloth surface and anti-skid rubber base for smooth and stable mouse movement.\n\nCompatible with supported gaming platforms and computers, including PS5, PS4, Xbox Series X/S, Xbox One, Steam Deck, ROG Ally, Windows PCs, and Mac.\n\nIncludes four essential gaming accessories in one convenient bundle.",
+      "recommendation": "We recommend the Orzly RX-250 because it offers four essential gaming accessories in one bundle, making it a convenient choice for gamers building or upgrading their setup. It combines an RGB keyboard, adjustable DPI mouse, stereo headset with microphone, and mouse pad. Its 4.4-star customer rating, more than 25,000 ratings, and 8K+ purchases in the past month make it a popular option on Amazon.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/orzly-hornet-rx-250-4-in-1-rgb-gaming-bu-mxxd50bj.jpg",
+      "priceText": "59.99",
+      "rating": 4.4,
+      "buyUrl": "https://www.amazon.com/Gaming-Keyboard-Headset-Backlight-Bundle/dp/B07TVK8WJP?crid=12JOI9ZML5B1E&dib=eyJ2IjoiMSJ9.aflh0TI9n2n046UKogNK3VOCSESEfuAdwJS35lYFgR_R6bfVr_jLu3de977PpwXF7AHTp_N6Gq7qEnt7YAukwAzF8S4iqsMwonbk58eJrRveYQgsKyOqIdWIsFFIK07jMfEOyW0euA-ooM8hCwx7dhEU-cJbOzeHAh6lbZLWkbI7Gvol53U_12XP_vSrTrlY8_DnzteqoST75fysjDZVRHScZ5ugckrgXZkrPOqmMyc.w-L6y_SA4hdMlWkSHbw13jRSUUCNkn_ZR908mR1GNq8&dib_tag=se&keywords=gaming&qid=1797862786&s=electronics&sprefix=gami%2Celectronics-intl-ship%2C557&sr=8-2&th=1&linkCode=ll2&tag=pickwisedeals-20&linkId=7ae10335dda08dbc735cf723f1e4fd9f&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "Complete 4-in-1 gaming accessory bundle",
+        "Full-size 104-key wired RGB gaming keyboard",
+        "19-key rollover and anti-ghosting technology",
+        "Customizable RGB keyboard lighting modes",
+        "Lightweight 90g ambidextrous gaming mouse",
+        "Four adjustable DPI levels: 1200, 1600, 2400 and 3200",
+        "Stereo gaming headset with foldable microphone",
+        "120-degree adjustable microphone rotation",
+        "Comfortable cushioned headset ear cups",
+        "Mouse pad with anti-skid rubber base",
+        "Compatible with supported PC and gaming console platforms",
+        "One-year replacement warranty stated by the brand"
+      ],
+      "pros": [
+        "Four useful gaming accessories included",
+        "4.4-star customer rating",
+        "More than 25,000 customer ratings",
+        "8K+ bought in the past month according to Amazon",
+        "RGB lighting for a colorful gaming setup",
+        "Adjustable mouse DPI settings",
+        "Ambidextrous mouse design",
+        "Anti-ghosting keyboard technology",
+        "Headset includes a microphone and in-line controls",
+        "One-year replacement warranty stated by the brand"
+      ],
+      "cons": [
+        "Wired accessories rather than wireless",
+        "Membrane keyboard rather than mechanical",
+        "Basic gaming mouse with four DPI settings",
+        "May not offer advanced customization found in premium gaming gear",
+        "Requires checking individual console and device compatibility",
+        "High international shipping and import charges to Pakistan"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "molosleeve-airtag-protective-case-shockp",
       "title": "MOLOSLEEVE AirTag Protective Case – Shockproof Hard PC Keychain Holder for AirTag 2nd Gen (2026) & 1st Gen (2021), Scratch-Resistant Tracker Cover, Black",
