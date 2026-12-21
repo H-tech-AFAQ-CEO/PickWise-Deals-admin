@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T16:01:24.482Z",
+  "updated": "2026-12-21T13:57:24.724Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,53 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "stanley-quencher-h2-0-flow-state-tumbler",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler – 30 oz, Peony Pink",
+      "category": "Home & Kitchen",
+      "description": "The STANLEY Quencher H2.0 FlowState Tumbler is a stylish 30 oz insulated stainless steel travel cup designed to keep your drinks cold or hot for hours. It features a comfortable handle, reusable straw, and innovative 3-position FlowState lid. Its cup-holder-compatible design makes it perfect for everyday use, office, gym, travel, and outdoor activities. Made with 90% recycled stainless steel and BPA-free materials. Dishwasher safe and built for long-lasting use.",
+      "recommendation": "A highly popular Stanley tumbler with 40K+ purchases in the past month on the displayed Amazon listing. We recommend it for its premium design, excellent customer rating, convenient handle, reusable straw, and practical insulation. A great choice for people who want a stylish and reusable everyday travel cup.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/stanley-quencher-h2-0-flow-state-tumbler-mxxc6n65.jpg",
+      "priceText": "20.00",
+      "rating": 4.7,
+      "buyUrl": "https://www.amazon.com/STANLEY-3-Position-Compatible-Insulated-Stainless/dp/B0CRMWHW47?crid=XB10AXGYHMJ&dib=eyJ2IjoiMSJ9.2bIn-RdLP01x0BkPLkK_ycT0VozZUYIiqtL7TrzMSgA7ht4kLjIj5xiBiDDkmw55d-T0X3ws4kHsDqq3A1oK0hr5KByPKQcSI6b9NDXlP6FgPVxcnxB-sHDzSWyJNTlVc5Se2pL193UlyDjFH_Hi-7Zp-7w7JOeBoqvKYSmBc23pyyQzYiBFVmKjYtGLt_mGkr-gDZ-qDL4F5UCs1t6NY5dZPxHrv0pe0YxyC30_hQVMNed1SO5HMrhrDbuuZmyG1mzLPqRmCz2v1xh_PCn01MZ2NhZO905RMfQnIl2gNGo.T_uama_SNrKKkLkIURliROJ0ifhX1Cl0HWu8C_MN7aw&dib_tag=se&keywords=HydroJug%2BTraveler%2Btumbler&qid=1797861015&s=kitchen-intl-ship&sprefix=%2Ckitchen-intl-ship%2C477&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=pickwisedeals-20&linkId=47717163bf9e909c1616a26581f18dbc&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "30 oz insulated stainless steel tumbler",
+        "30 oz insulated stainless steel tumbler",
+        "Stylish Peony Pink color",
+        "Double-wall vacuum insulation",
+        "Advanced 3-position FlowState lid",
+        "Reusable drinking straw included",
+        "Comfortable ergonomic handle",
+        "Fits most car cup holders",
+        "Made with 90% recycled stainless steel",
+        "BPA-free materials",
+        "Dishwasher safe"
+      ],
+      "pros": [
+        "Excellent 4.7-star customer rating",
+        "Attractive design",
+        "Convenient handle",
+        "Insulated stainless steel",
+        "Cup-holder compatible"
+      ],
+      "cons": [
+        "Larger size may be bulky",
+        "Not completely leakproof",
+        "Premium price outside deals",
+        "International shipping may cost extra"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "spaceaid-bamboo-food-storage-bag-organiz",
       "title": "SpaceAid Bamboo Food Storage Bag Organizer – 4 Slots",
