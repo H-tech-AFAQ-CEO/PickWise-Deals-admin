@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21T14:22:34.591Z",
+  "updated": "2026-12-21T14:28:56.403Z",
   "categories": [
     "Electronics",
     "Computers & Accessories",
@@ -16,6 +16,67 @@
     "Gadgets"
   ],
   "products": [
+    {
+      "id": "comhoma-big-and-tall-office-chair-high-b",
+      "title": "COMHOMA Big and Tall Office Chair – High Back Faux Leather Gaming Chair with Footrest, Pocket Spring Lumbar Support and Outward Fixed Soft Armrests, Ergonomic Executive Chair, Jet Black",
+      "category": "Office Products",
+      "description": "Experience comfortable seating with the COMHOMA Big and Tall Office Chair, a high-back ergonomic chair designed for office work, gaming, reading, and relaxation.\n\nFeaturing a 3D wrapping backrest with dual-layer high-density foam and high-loft fiber, this chair is designed to support the curves of your neck, shoulders, and back. Its spacious seat incorporates pocket spring support for enhanced seating comfort and breathability.\n\nThe chair includes outward fixed soft armrests, an adjustable footrest, and a reclining backrest that adjusts from 90° to 135°, allowing you to switch between working and relaxing positions.\n\nBuilt with a BIFMA-certified five-star base, metal armrest frame, and SGS-3 certified gas lift tested for over 120,000 lift cycles. It supports up to 300 lbs and offers 360-degree swivel movement with smooth-rolling casters.\n\nThe chair provides approximately 10 cm of height adjustment and is designed for users between 5'1\" and 6'2\".\n\nFinished in jet-black faux leather, it is a versatile addition to home offices, gaming rooms, and executive workspaces.\n\nAssembly is estimated at 15–30 minutes according to the product listing.",
+      "recommendation": "We recommend this COMHOMA chair for customers looking for a spacious, comfortable office or gaming chair with useful relaxation features. Its high-back ergonomic design, pocket spring seating, soft fixed armrests, adjustable footrest, and reclining backrest make it a versatile option for work and leisure. With a 4.5-star rating, nearly 5,000 customer ratings, and 1K+ purchases in the past month according to Amazon, it is a popular choice worth considering.",
+      "imageUrl": "https://raw.githubusercontent.com/h-tech-afaq-ceo/PickWise-Deals-admin/main/images/comhoma-big-and-tall-office-chair-high-b-mxxdcchm.jpg",
+      "priceText": "139.96",
+      "rating": 4.5,
+      "buyUrl": "https://www.amazon.com/COMHOMA-Footrest-Executive-Ergonomic-Armrests/dp/B0HGYCTPGG?crid=S719D31SN0JO&dib=eyJ2IjoiMSJ9.072xxFxh9NHUcslCju1xqDCf1LeXYc4OmHsc6fN72z7Kefe6vaCBN6DX_WryxekrTJhXxbbm89m_oswfDQdA1NGaqGJLDERf7i9PEEklkssu6K0kHQ9EEqA3ZxWYTO_5j7sk_fhIsZ8z6Ewvn-BFhNKsqBn2kVdVSV-AXvnlACPy_JnU9-l2u6xDTShdw19BXF3MFFozHmJ3nf2B_uonxu6m4_bqqXaBPI4YjSGx7nA.Dj6GIm3HqRvvS9tpSv_0_QnmxiBLwm2MDz9O3tOgX5k&dib_tag=se&keywords=gaming%2Bchairs&qid=1797863071&s=specialty-aps&sprefix=gaming%2Cdeals-intl-ship%2C521&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=pickwisedeals-20&linkId=aa76c7b5a77955858aa6c984b761bd31&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "highlights": [
+        "High-back ergonomic office and gaming chair",
+        "3D wrapping lumbar support design",
+        "Dual-layer high-density foam and high-loft fiber",
+        "Spacious seat with pocket spring support",
+        "Outward fixed soft armrests",
+        "Adjustable footrest for relaxation",
+        "Reclining backrest from 90° to 135°",
+        "Approximately 10 cm height adjustment",
+        "Designed for users between 5'1\" and 6'2\"",
+        "Supports up to 300 lbs",
+        "BIFMA-certified five-star base",
+        "SGS-3 certified gas lift tested for over 120,000 lift cycles",
+        "Metal armrest frame",
+        "360-degree swivel movement",
+        "Smooth-rolling casters",
+        "Jet-black faux leather finish",
+        "Estimated assembly time of 15–30 minutes"
+      ],
+      "pros": [
+        "Comfort-focused high-back design",
+        "Spacious seating area",
+        "Pocket spring seat support",
+        "Adjustable footrest included",
+        "Reclining backrest up to 135 degrees",
+        "Soft fixed armrests",
+        "360-degree swivel functionality",
+        "Supports up to 300 lbs",
+        "Strong 4.5-star customer rating",
+        "Nearly 5,000 customer ratings",
+        "Suitable for office work, gaming, and relaxation"
+      ],
+      "cons": [
+        "Armrests are fixed and not adjustable",
+        "Requires assembly",
+        "Faux leather may feel warmer than mesh upholstery",
+        "Large chair requires sufficient desk space",
+        "Maximum stated weight capacity is 300 lbs",
+        "Bulky design may be difficult to move between rooms"
+      ],
+      "tags": [
+        "top",
+        "trending",
+        "value",
+        "new"
+      ],
+      "markets": [
+        "US"
+      ],
+      "featured": true
+    },
     {
       "id": "orzly-hornet-rx-250-4-in-1-rgb-gaming-bu",
       "title": "Orzly Hornet RX-250 4-in-1 RGB Gaming Bundle – Wired Gaming Keyboard, Mouse, Headset & Mouse Pad for PC, PS5, PS4, Xbox, Steam Deck and Mac – Black",
